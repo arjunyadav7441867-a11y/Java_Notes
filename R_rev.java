@@ -1,4 +1,3 @@
-package Recursion;
 public class R_rev {
     public static void main(String[] args) {
         System.out.print(palin(98789));

@@ -1,5 +1,3 @@
-package Recursion;
-
 public class Pattern {
     public static void main(String[] args) {
         printPattern2(5,0);

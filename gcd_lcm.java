@@ -1,4 +1,3 @@
-package Recursion;
 public class gcd_lcm {
     public static void main(String[] args) {
         System.out.print(lcm(4,8));

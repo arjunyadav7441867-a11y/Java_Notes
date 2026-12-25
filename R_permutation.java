@@ -1,5 +1,4 @@
 import java.util.ArrayList;
-
 public class R_permutation {
     public static void main(String[] args) {
         //Permutation("","abc");

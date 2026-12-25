@@ -1,6 +1,4 @@
-package Recursion;
-
-public class String {
+public class StringRecursion {
     public static void main(java.lang.String[] args) {
         //skip("", "ahrvakagaf");
         // System.out.print(skip("avvasjgfuaaaa"));

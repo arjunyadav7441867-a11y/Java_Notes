@@ -1,4 +1,3 @@
-package Recursion;
 public class R_product {
     public static void main(String[] args) {
         System.out.println(product(100,5));

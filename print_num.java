@@ -1,4 +1,3 @@
-package Recursion;
 public class print_num {
     public static void main(String[] args) {
         //print(10);
